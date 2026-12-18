@@ -1,66 +1,29 @@
 proxies:
     - alpn:
-        - http/1.1
-      client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1FA\U0001F1F8US_130|7.4MB/s|GPT⁺-US"
-      network: ws
-      port: "443"
-      server: piracy-android.video-streams.org
-      servername: piracy-android.video-streams.org
-      tls: true
-      type: vless
+        - h3
+      auth: QMpJVYJVps
+      name: "\U0001F1FA\U0001F1F8US_200|5.2MB/s|GPT⁺-US|GHub-mitjavaz1"
+      password: QMpJVYJVps
+      port: 52341
+      server: cloudcone.20240211.xyz
+      skip-cert-verify: true
+      sni: cloudcone.20240211.xyz
+      sub_tag: GHub-mitjavaz1
+      type: hysteria2
       udp: true
-      uuid: 19d0ad4a-0d12-417f-b608-cbe0b94c5fe1
-      ws-opts:
-        headers:
-            Host: piracy-android.video-streams.org
-            User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/44.0.2403.157 Safari/537.36
-        path: /ws
-      xudp: true
+    - name: "\U0001F1E9\U0001F1EADE_76|3.3MB/s|GPT⁺-US|GHub-ermaozi"
+      port: 443
+      server: 172.64.68.89
+      skip-cert-verify: true
+      sni: 172.64.68.89
+      sub_tag: GHub-ermaozi
+      tls: true
+      type: http
     - alpn:
         - http/1.1
       client-fingerprint: chrome
       encryption: none
-      name: "\U0001F1FA\U0001F1F8US_131|7.4MB/s|GPT⁺-US"
-      network: ws
-      port: "443"
-      server: grimness-backlogs.cdn-content.com
-      servername: grimness-backlogs.cdn-content.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: 8527128d-1d6b-4a69-971b-19762c0c7fa0
-      ws-opts:
-        headers:
-            Host: grimness-backlogs.cdn-content.com
-            User-Agent: Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/56.0.2924.87 Safari/537.36
-        path: /ws
-      xudp: true
-    - alpn:
-        - http/1.1
-      client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1FA\U0001F1F8US_132|7.4MB/s|GPT⁺-US"
-      network: ws
-      port: "443"
-      server: grimness-backlogs.cdn-content.com
-      servername: grimness-backlogs.cdn-content.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: 69a49cab-5eb7-4624-9fca-d4160b573fa0
-      ws-opts:
-        headers:
-            Host: grimness-backlogs.cdn-content.com
-            User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_12_6) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/61.0.3163.100 Safari/537.36
-        path: /ws
-      xudp: true
-    - alpn:
-        - http/1.1
-      client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1FA\U0001F1F8US_133|5.8MB/s|GPT⁺-US"
+      name: "\U0001F1FA\U0001F1F8US_201|7.3MB/s|GPT⁺-US"
       network: ws
       port: "443"
       server: ghosts-spasm.quick-cdn.net
@@ -79,7 +42,26 @@ proxies:
         - http/1.1
       client-fingerprint: chrome
       encryption: none
-      name: "\U0001F1FA\U0001F1F8US_134|7.4MB/s|GPT⁺-US"
+      name: "\U0001F1FA\U0001F1F8US_202|6.5MB/s|GPT⁺-US"
+      network: ws
+      port: "443"
+      server: grimness-backlogs.cdn-content.com
+      servername: grimness-backlogs.cdn-content.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: ae119389-67f1-4c3a-94d0-5f3d7c3f563f
+      ws-opts:
+        headers:
+            Host: grimness-backlogs.cdn-content.com
+            User-Agent: Mozilla/5.0 (Linux; Android 6.0.1; SM-G532G Build/MMB29T) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/63.0.3239.83 Mobile Safari/537.36
+        path: /ws
+      xudp: true
+    - alpn:
+        - http/1.1
+      client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1FA\U0001F1F8US_203|7.4MB/s|GPT⁺-US"
       network: ws
       port: "443"
       server: bounded-crammed.video-streams.org
@@ -87,73 +69,37 @@ proxies:
       tls: true
       type: vless
       udp: true
-      uuid: ae119389-67f1-4c3a-94d0-5f3d7c3f563f
-      ws-opts:
-        headers:
-            Host: bounded-crammed.video-streams.org
-            User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/48.0.2564.109 Safari/537.36
-        path: /ws
-      xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1FA\U0001F1F8US_135|7.3MB/s|GPT⁺-US"
-      network: ws
-      port: "443"
-      server: guessable-turnpikes.cdn-content.com
-      servername: guessable-turnpikes.cdn-content.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: 43773fc2-dae9-430d-937c-525c9410feea
-      ws-opts:
-        headers:
-            Host: guessable-turnpikes.cdn-content.com
-            User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/62.0.3202.94 Safari/537.36
-        path: /ws
-      xudp: true
-    - alpn:
-        - http/1.1
-      client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1FA\U0001F1F8US_136|2.8MB/s|GPT⁺-US"
-      network: ws
-      port: "443"
-      server: ghosts-spasm.quick-cdn.net
-      servername: ghosts-spasm.quick-cdn.net
-      tls: true
-      type: vless
-      udp: true
       uuid: 69a49cab-5eb7-4624-9fca-d4160b573fa0
       ws-opts:
         headers:
-            Host: ghosts-spasm.quick-cdn.net
-            User-Agent: Mozilla/5.0 (X11; U; Linux i586; en-US) AppleWebKit/533.2 (KHTML, like Gecko) Chrome/5.0.342.1 Safari/533.2
+            Host: bounded-crammed.video-streams.org
+            User-Agent: Mozilla/5.0 (Linux; Android 4.4.2; de-de; SAMSUNG GT-I9195 Build/KOT49H) AppleWebKit/537.36 (KHTML, like Gecko) Version/1.5 Chrome/28.0.1500.94 Mobile Safari/537.36
         path: /ws
       xudp: true
     - alpn:
         - http/1.1
       client-fingerprint: chrome
       encryption: none
-      name: "\U0001F1FA\U0001F1F8US_137|6.9MB/s|GPT⁺-US"
+      name: "\U0001F1FA\U0001F1F8US_204|7.4MB/s|GPT⁺-US"
       network: ws
       port: "443"
-      server: minimize-evenness.cdn-content.com
-      servername: minimize-evenness.cdn-content.com
+      server: bounded-crammed.video-streams.org
+      servername: bounded-crammed.video-streams.org
       tls: true
       type: vless
       udp: true
-      uuid: ad6a20fb-5484-4c59-b745-662afe232270
+      uuid: c7ebdd04-3c92-4d70-8632-3236b3b86e92
       ws-opts:
         headers:
-            Host: minimize-evenness.cdn-content.com
-            User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.67 Safari/537.36
+            Host: bounded-crammed.video-streams.org
+            User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/55.0.2883.87 Safari/537.36
         path: /ws
       xudp: true
     - alpn:
         - http/1.1
       client-fingerprint: chrome
       encryption: none
-      name: "\U0001F1FA\U0001F1F8US_138|6.9MB/s|GPT⁺-US"
+      name: "\U0001F1FA\U0001F1F8US_205|4.6MB/s|GPT⁺-US"
       network: ws
       port: "443"
       server: ghosts-spasm.quick-cdn.net
@@ -172,7 +118,7 @@ proxies:
         - http/1.1
       client-fingerprint: chrome
       encryption: none
-      name: "\U0001F1FA\U0001F1F8US_139|5.7MB/s|GPT⁺-US"
+      name: "\U0001F1FA\U0001F1F8US_206|7.3MB/s|GPT⁺-US"
       network: ws
       port: "443"
       server: grimness-backlogs.cdn-content.com
@@ -180,10 +126,185 @@ proxies:
       tls: true
       type: vless
       udp: true
-      uuid: 3ad2c58d-f700-4840-ae51-50dcb26063e4
+      uuid: 69a49cab-5eb7-4624-9fca-d4160b573fa0
       ws-opts:
         headers:
             Host: grimness-backlogs.cdn-content.com
-            User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/70.0.3538.77 Safari/537.36
+            User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_12_6) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/61.0.3163.100 Safari/537.36
         path: /ws
       xudp: true
+    - alpn:
+        - http/1.1
+      client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1FA\U0001F1F8US_207|6.8MB/s|GPT⁺-US"
+      network: ws
+      port: "443"
+      server: ghosts-spasm.quick-cdn.net
+      servername: ghosts-spasm.quick-cdn.net
+      tls: true
+      type: vless
+      udp: true
+      uuid: 69a49cab-5eb7-4624-9fca-d4160b573fa0
+      ws-opts:
+        headers:
+            Host: ghosts-spasm.quick-cdn.net
+            User-Agent: Mozilla/5.0 (X11; U; Linux i586; en-US) AppleWebKit/533.2 (KHTML, like Gecko) Chrome/5.0.342.1 Safari/533.2
+        path: /ws
+      xudp: true
+    - alpn:
+        - http/1.1
+      client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1FA\U0001F1F8US_208|7.3MB/s|GPT⁺-US"
+      network: ws
+      port: "443"
+      server: piracy-android.video-streams.org
+      servername: piracy-android.video-streams.org
+      tls: true
+      type: vless
+      udp: true
+      uuid: 19d0ad4a-0d12-417f-b608-cbe0b94c5fe1
+      ws-opts:
+        headers:
+            Host: piracy-android.video-streams.org
+            User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/44.0.2403.157 Safari/537.36
+        path: /ws
+      xudp: true
+    - fingerprint: ""
+      name: "\U0001F1F9\U0001F1FCTW_34|1.7MB/s|GPT⁺-TW"
+      password: 0324fbc29561
+      port: "443"
+      server: mfjh645drfj1dr6j5.df6h451rh.xin
+      skip-cert-verify: true
+      sni: ""
+      type: anytls
+      udp: true
+      username: 0324fbc29561
+    - alpn:
+        - h2
+      client-fingerprint: chrome
+      encryption: mlkem768x25519plus.native.0rtt.100-111-1111.75-0-111.50-0-3333.zD4NXLQn5hNpcFEq8Dd1eyYHn21CXLATo99gXpZKzVg
+      flow: xtls-rprx-vision
+      name: "\U0001F1FA\U0001F1F8US_209|4.5MB/s|GPT⁺-US"
+      network: xhttp
+      port: "443"
+      server: 8aeb59f4.baiduapk.cn
+      servername: 9873a611.m3u8.csabds.pay.cfcndns.pp.ua
+      tls: true
+      type: vless
+      udp: true
+      uuid: f85fb287-993c-483e-aff8-88121ee60c6c
+      xhttp-opts:
+        mode: auto
+        path: /zones
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1E8\U0001F1E6CA_48|6.7MB/s|GPT⁺"
+      network: ws
+      port: "443"
+      server: cdn2.bpcdn.cc
+      servername: career-dish-diamond-campbell.trycloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 166d4362-62c4-4ae4-a8b7-4ccfe808d360
+      ws-opts:
+        headers:
+            Host: career-dish-diamond-campbell.trycloudflare.com
+            User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/50.0.2661.102 Safari/537.36
+        path: /203a4e795975a9ea?ed=2560
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1E8\U0001F1E6CA_49|1.1MB/s|GPT⁺-CA"
+      network: ws
+      port: "443"
+      server: fbi.gov
+      servername: career-dish-diamond-campbell.trycloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 166d4362-62c4-4ae4-a8b7-4ccfe808d360
+      ws-opts:
+        headers:
+            Host: career-dish-diamond-campbell.trycloudflare.com
+            User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/56.0.2924.87 Safari/537.36
+        path: /203a4e795975a9ea?ed=2560
+      xudp: true
+    - alpn:
+        - h2
+        - http/1.1
+      idle-session-check-interval: 30
+      idle-session-timeout: 30
+      min-idle-session: 0
+      name: "\U0001F1F9\U0001F1FCTW_35|1.6MB/s|GPT⁺-TW"
+      password: f317989fba5fedb0
+      port: 2577
+      server: k6nqshgxs5bxxayn3an4cgnlmsuiptmfxa3rlur54zta.glados.dnsbot.net
+      skip-cert-verify: true
+      sni: 310518.default.cloudflare.systems
+      type: anytls
+      udp: true
+      udp-over-tcp: true
+    - alpn:
+        - h2
+        - http/1.1
+      idle-session-check-interval: 30
+      idle-session-timeout: 30
+      min-idle-session: 0
+      name: "\U0001F1F9\U0001F1FCTW_36|1.2MB/s|GPT⁺-TW"
+      password: xgBYsTFNLzCGP4xbqkPCn8-s
+      port: 443
+      server: yiw3ainnsz4wcugygyya6koauqo7lbcaigpro4lsh74a.glados.dnsbot.net
+      skip-cert-verify: false
+      sni: framedump.net
+      type: anytls
+      udp: true
+      udp-over-tcp: true
+    - alpn:
+        - h2
+        - http/1.1
+      idle-session-check-interval: 30
+      idle-session-timeout: 30
+      min-idle-session: 0
+      name: "\U0001F1F9\U0001F1FCTW_37|4.4MB/s|GPT⁺-TW"
+      password: f317989fba5fedb0
+      port: 2577
+      server: 4cl3jr5xnfl6ca24ap4ismfpwwscskyv42afsftenmqq.glados.dnsbot.net
+      skip-cert-verify: true
+      sni: 310518.default.cloudflare.systems
+      type: anytls
+      udp: true
+      udp-over-tcp: true
+    - alpn:
+        - h2
+        - http/1.1
+      idle-session-check-interval: 30
+      idle-session-timeout: 30
+      min-idle-session: 0
+      name: "\U0001F1F9\U0001F1FCTW_38|1.7MB/s|GPT⁺-TW"
+      password: f317989fba5fedb0
+      port: 2577
+      server: 5crhulozkarirm3ynseizbvh7qtfmycit7tgdilextkq.glados.dnsbot.net
+      skip-cert-verify: true
+      sni: 310518.default.cloudflare.systems
+      type: anytls
+      udp: true
+      udp-over-tcp: true
+    - alpn:
+        - h2
+        - http/1.1
+      idle-session-check-interval: 30
+      idle-session-timeout: 30
+      min-idle-session: 0
+      name: "\U0001F1F9\U0001F1FCTW_39|5.5MB/s|GPT⁺-TW"
+      password: f317989fba5fedb0
+      port: 2577
+      server: op5y4v6wzd5ud5vwztl77ya3r2w2v7cvis6tb2xrylfa.glados.dnsbot.net
+      skip-cert-verify: true
+      sni: 310518.default.cloudflare.systems
+      type: anytls
+      udp: true
+      udp-over-tcp: true
