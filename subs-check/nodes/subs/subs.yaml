@@ -33,11 +33,11 @@ ipv6: true
 
 #请求外部节点组
 proxy-providers:
-  all:
+  all1:
     type: http
-    url: https://wget.la/https://raw.githubusercontent.com/mitjavaz/memo/refs/heads/master/subs-check/nodes/subs/subs.yaml
-    interval: 3600
-    path: ./proxy_provider/all.yaml
+    url: https://wget.la/https://raw.githubusercontent.com/mitjavaz/memo/refs/heads/master/subs-check/nodes/all1.yaml
+    interval: 3600 # ← 订阅“内容”多久重拉一次（秒）
+    path: ./proxy_provider/all1.yaml
     health-check:
       enable: true
       url: https://www.youtube.com/generate_204
@@ -45,77 +45,95 @@ proxy-providers:
       timeout: 5000 # 超时（毫秒）
       lazy: true # 默认true：节点没被任何策略组使用时，不测
       expected-status: 204 # 期望返回的状态码
+    exclude-type: "http"
+    override:
+      additional-prefix: "⚡Sub1 "
+  all2:
+    type: http
+    url: https://wget.la/https://raw.githubusercontent.com/mitjavaz/memo/refs/heads/master/subs-check/nodes/all2.yaml
+    interval: 3600 # ← 订阅“内容”多久重拉一次（秒）
+    path: ./proxy_provider/all2.yaml
+    health-check:
+      enable: true
+      url: https://www.youtube.com/generate_204
+      interval: 300 # 检查间隔（秒）
+      timeout: 5000 # 超时（毫秒）
+      lazy: true # 默认true：节点没被任何策略组使用时，不测
+      expected-status: 204 # 期望返回的状态码
+    exclude-type: "http"
+    override:
+      additional-prefix: "⚡Sub2 "
+  all3:
+    type: http
+    url: https://wget.la/https://raw.githubusercontent.com/mitjavaz/memo/refs/heads/master/subs-check/nodes/all3.yaml
+    interval: 3600 # ← 订阅“内容”多久重拉一次（秒）
+    path: ./proxy_provider/all3.yaml
+    health-check:
+      enable: true
+      url: https://www.youtube.com/generate_204
+      interval: 300 # 检查间隔（秒）
+      timeout: 5000 # 超时（毫秒）
+      lazy: true # 默认true：节点没被任何策略组使用时，不测
+      expected-status: 204 # 期望返回的状态码
+    exclude-type: "http"
+    override:
+      additional-prefix: "⚡Sub3 "
 
 #代理分组
 proxy-groups:
-  - name: "🚀 代理模式"
+  - name: "🔰 代理模式"
     type: select
-    proxies:
-      - 代理直连
-      - 🚀 节点集合
-      - ♻️ 测速策略
-      - ♻️ 回滚策略
+    proxies: [✅ 代理直连, ❌ 禁止连接, ♻️ 延迟策略, ♻️ 回滚策略]
+    use: [all1, all2, all3]
 
-  - name: "🚀 节点集合"
+  - name: "♻️ GPT代理"
     type: select
-    use:
-      - all
-
-  - name: "🚀 GPT代理"
-    type: select
-    use:
-      - all
+    use: [all1, all2, all3]
     exclude-fliter: "GPT"
 
-  - name: "代理直连"
-    type: select
-    use:
-      - DIRECT
-
-  - name: "♻️ 测速策略"
+  - name: "♻️ 延迟策略"
     type: url-test
-    use:
-      - all
+    use: [all1, all2, all3]
     url: "https://www.youtube.com/generate_204"
     interval: 600
-    lazy: true
 
   - name: "♻️ 回滚策略"
     type: fallback
-    use:
-      - all
+    use: [all1, all2, all3]
     url: "https://www.youtube.com/generate_204"
     interval: 600
-    lazy: true
+
+  - name: "✅ 代理直连"
+    type: select
+    proxies:
+      - DIRECT
+
+  - name: "❌ 禁止连接"
+    type: select
+    proxies:
+      - REJECT
 
 rule-providers:
-  PROXY_RULES:
+  PROXY:
     type: http
     path: ./proxy_rules.yaml
     url: "https://wget.la/https://raw.githubusercontent.com/mitjavaz/memo/master/ClashRules/rule/proxy_rules.yaml"
-    interval: 3600
+    interval: 86400
     behavior: classical
     format: text
     proxy: DIRECT
-  chatGPT_RULES:
+
+  GPT:
     type: http
-    path: ./proxy_rules.yaml
+    path: ./chatGPT_rules.yaml
     url: "https://wget.la/https://raw.githubusercontent.com/mitjavaz/memo/master/ClashRules/rule/chatGPT_rules.yaml"
-    interval: 3600
-    behavior: classical
-    format: text
-    proxy: DIRECT
-  AD_RULES:
-    type: http
-    path: ./AD_rules.yaml
-    url: "https://wget.la/https://raw.githubusercontent.com/mitjavaz/memo/master/ClashRules/rule/AD_rules.yaml"
-    interval: 3600
+    interval: 86400
     behavior: classical
     format: text
     proxy: DIRECT
 
 rules:
-  - RULE-SET,PROXY_RULES,🚀 代理模式
-  - RULE-SET,chatGPT_RULES,🚀 GPT代理
+  - RULE-SET,PROXY,🔰 代理模式
+  - RULE-SET,GPT,🚀 GPT代理
   - RULE-SET,AD_RULES,REJECT
   - MATCH,DIRECT
