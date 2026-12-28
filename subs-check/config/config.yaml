@@ -25,7 +25,7 @@ check-interval: 3600
 # "*/30 * * * *" 表示每30分钟执行一次
 # cron-expression: "*/30 * * * *"
 
-# 保存几个成功的节点，为0代表不限制 
+# 保存几个成功的节点，为0代表不限制
 # 如果你的并发数量超过这个参数，那么成功的结果可能会大于这个数值
 # success-limit <= success <= success-limit+concurrent
 success-limit: 0
@@ -78,13 +78,13 @@ media-check: true
 # 流媒体检测超时时间(秒)，未设置则默认为10秒
 media-check-timeout: 5
 platforms:
-  #- iprisk
-  #- tiktok
-  #- youtube
-  #- netflix
-  #- disney
+  - iprisk
+  - tiktok
+  - youtube
+  - netflix
+  - disney
   - openai
-  #- gemini
+  - gemini
 
 # 保留最近N天内可用的历史节点（天）
 # 开启后每次检测会保存节点快照到 output/history/ 目录
@@ -121,7 +121,7 @@ callback-script: ""
 apprise-api-server: ""
 # 填写通知目标
 # 支持100+ 个通知渠道，详细格式请参照 https://github.com/caronc/apprise
-recipient-url: 
+recipient-url:
   # telegram格式：tgram://{bot_token}/{chat_id}
   # - tgram://xxxxxx/-1002149239223
   # 钉钉格式：dingtalk://{Secret}@{ApiKey}
@@ -150,7 +150,6 @@ sub-store-produce-cron: ""
 # 例如：Brak: "SUB_STORE_PUSH_SERVICE=https://api.day.app/XXXXXXXXXXXX/[推送标题]/[推送内容]"
 # 注意：仅需修改 XXXXXXXXXXXX 为自己的 token，[推送标题]/[推送内容] 会被sub-store自动替换为对应的内容
 sub-store-push-service: ""
-
 
 # 覆写订阅的url，这个的作用是生成带指定规则的mihomo/clash.meta订阅链接
 # 防止网络不好，所以现在内置，依赖:8199端口
@@ -226,7 +225,6 @@ sub-urls-remote:
   #- https://wget.la/https://raw.githubusercontent.com/mitjavaz/memo/master/github-nodes.yaml
   - http://127.0.0.1:8199/sub/github-nodes.yaml
   - http://127.0.0.1:8199/sub/other-nodes.yaml
-
 
 # 订阅地址 支持 clash/mihomo/v2ray/base64 格式的订阅链接
 # 如果用户想明确使用clash类型，那可以在支持的订阅链接结尾加上 &flag=clash.meta
