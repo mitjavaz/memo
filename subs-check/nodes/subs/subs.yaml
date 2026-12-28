@@ -91,7 +91,7 @@ proxy-providers:
 proxy-groups:
   - name: "🔰 代理模式"
     type: select
-    proxies: [✅ 代理直连, ❌ 禁止连接, ♻️ 延迟策略, ♻️ 回滚策略]
+    proxies: [✅ 国内直连, ❌ 禁止连接, ♻️ 延迟策略, ♻️ 回滚策略]
     use: [all1, all2, all3]
 
   - name: "♻️ GPT代理"
@@ -111,7 +111,7 @@ proxy-groups:
     url: "https://www.youtube.com/generate_204"
     interval: 600
 
-  - name: "✅ 代理直连"
+  - name: "✅ 国内直连"
     type: select
     proxies:
       - DIRECT
@@ -128,7 +128,15 @@ rule-providers:
     url: "https://wget.la/https://raw.githubusercontent.com/mitjavaz/memo/master/ClashRules/rule/proxy_rules.yaml"
     interval: 86400
     behavior: classical
-    format: text
+    format: yaml
+    proxy: DIRECT
+  CN:
+    type: http
+    path: ./CN_rules.yaml
+    url: "https://wget.la/https://raw.githubusercontent.com/mitjavaz/memo/master/ClashRules/rule/CN_rules.yaml"
+    interval: 86400
+    behavior: classical
+    format: yaml
     proxy: DIRECT
   GPT:
     type: http
@@ -136,11 +144,22 @@ rule-providers:
     url: "https://wget.la/https://raw.githubusercontent.com/mitjavaz/memo/master/ClashRules/rule/chatGPT_rules.yaml"
     interval: 86400
     behavior: classical
-    format: text
+    format: yaml
+    proxy: DIRECT
+  AD:
+    type: http
+    path: ./AD_rules.yaml
+    url: "https://wget.la/https://raw.githubusercontent.com/mitjavaz/memo/master/ClashRules/rule/AD_rules.yaml"
+    interval: 86400
+    behavior: classical
+    format: yaml
     proxy: DIRECT
 
 rules:
+  - RULE-SET,CN,✅ 国内直连
   - RULE-SET,PROXY,🔰 代理模式
-  - RULE-SET,GPT,🚀 GPT代理
-  - RULE-SET,AD_RULES,❌ 禁止连接
-  - MATCH,✅ 代理直连
+  - RULE-SET,GPT,♻️ GPT代理
+  - RULE-SET,AD,❌ 禁止连接
+  - GEOSITE,cn,✅ 国内直连
+  - GEOIP,CN,✅ 国内直连
+  - MATCH,🔰 代理模式
