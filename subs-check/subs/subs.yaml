@@ -94,7 +94,7 @@ proxy-groups:
     proxies: [✅ 国内直连, ❌ 禁止连接, ♻️ 延迟策略, ♻️ 回滚策略]
     use: [all1, all2, all3]
 
-  - name: "♻️ GPT代理"
+  - name: "♻️ AI专属"
     type: select
     use: [all1, all2, all3]
     fliter: "GPT"
@@ -124,8 +124,8 @@ proxy-groups:
 rule-providers:
   PROXY:
     type: http
-    path: ./proxy_rules.yaml
-    url: "https://wget.la/https://github.com/mitjavaz/memo/blob/master/subs-check/nodes/subs/proxy_rules.yaml"
+    path: ./Proxy_rules.yaml
+    url: "https://wget.la/https://github.com/mitjavaz/memo/blob/master/subs-check/subs/Proxy_rules.yaml"
     interval: 86400
     behavior: classical
     format: yaml
@@ -133,15 +133,15 @@ rule-providers:
   CN:
     type: http
     path: ./CN_rules.yaml
-    url: "https://wget.la/https://github.com/mitjavaz/memo/blob/master/subs-check/nodes/subs/CN_rules.yaml"
+    url: "https://wget.la/https://github.com/mitjavaz/memo/blob/master/subs-check/subs/CN_rules.yaml"
     interval: 86400
     behavior: classical
     format: yaml
     proxy: DIRECT
-  GPT:
+  AI:
     type: http
-    path: ./chatGPT_rules.yaml
-    url: "https://wget.la/https://github.com/mitjavaz/memo/blob/master/subs-check/nodes/subs/chatGPT_rules.yaml"
+    path: ./Ai_rules.yaml
+    url: "https://wget.la/https://github.com/mitjavaz/memo/blob/master/subs-check/subs/Ai_rules.yaml"
     interval: 86400
     behavior: classical
     format: yaml
@@ -149,7 +149,7 @@ rule-providers:
   AD:
     type: http
     path: ./Adblock.yaml
-    url: "https://wget.la/https://github.com/mitjavaz/memo/blob/master/subs-check/nodes/subs/Adblock.yaml"
+    url: "https://wget.la/https://github.com/mitjavaz/memo/blob/master/subs-check/subs/Adblock.yaml"
     interval: 86400
     behavior: classical
     format: yaml
@@ -158,7 +158,7 @@ rule-providers:
 rules:
   - RULE-SET,CN,✅ 国内直连
   - RULE-SET,PROXY,🔰 代理模式
-  - RULE-SET,GPT,♻️ GPT代理
+  - RULE-SET,AI,♻️ AI专属
   - RULE-SET,AD,❌ 禁止连接
   - GEOSITE,cn,✅ 国内直连
   - GEOIP,CN,✅ 国内直连
