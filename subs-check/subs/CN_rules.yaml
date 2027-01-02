@@ -1,4 +1,17 @@
 payload:
+# > 客户端
+  - PROCESS-NAME,qbittorrent.exe
+  - PROCESS-NAME,qbittorrent
+  - PROCESS-NAME,qbittorrent-nox
+  - PROCESS-NAME,Transmission.exe
+  - PROCESS-NAME,transmission-daemon
+  - PROCESS-NAME,aria2c.exe
+  - PROCESS-NAME,aria2c
+  - PROCESS-NAME,BitComet.exe
+  - PROCESS-NAME,deluged
+  - PROCESS-NAME,rtorrent
+  - DST-PORT,6881-6889      # 很多客户端默认段，留着无害
+  - DST-PORT,51413          # Transmission 默认端口
 # > PT站
   - DOMAIN-SUFFIX,carpt.net
   - DOMAIN-SUFFIX,btschool.club
